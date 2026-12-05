@@ -554,6 +554,18 @@
     <xhtml:link rel="alternate" hreflang="zh-TW" href="https://codefont.dev/zh-tw/fonts/hasklig"/>
   </url>
   <url>
+    <loc>https://codefont.dev/de/fonts/helix-mono</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://codefont.dev/de/fonts/helix-mono"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://codefont.dev/fonts/helix-mono"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://codefont.dev/fr/fonts/helix-mono"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://codefont.dev/ja/fonts/helix-mono"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://codefont.dev/ko/fonts/helix-mono"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://codefont.dev/pt/fonts/helix-mono"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://codefont.dev/fonts/helix-mono"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://codefont.dev/zh-cn/fonts/helix-mono"/>
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://codefont.dev/zh-tw/fonts/helix-mono"/>
+  </url>
+  <url>
     <loc>https://codefont.dev/de/fonts/ia-writer-mono</loc>
     <xhtml:link rel="alternate" hreflang="de" href="https://codefont.dev/de/fonts/ia-writer-mono"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://codefont.dev/fonts/ia-writer-mono"/>
@@ -746,6 +758,18 @@
     <xhtml:link rel="alternate" hreflang="zh-TW" href="https://codefont.dev/zh-tw/fonts/lucida-console"/>
   </url>
   <url>
+    <loc>https://codefont.dev/de/fonts/luciole-mono</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://codefont.dev/de/fonts/luciole-mono"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://codefont.dev/fonts/luciole-mono"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://codefont.dev/fr/fonts/luciole-mono"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://codefont.dev/ja/fonts/luciole-mono"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://codefont.dev/ko/fonts/luciole-mono"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://codefont.dev/pt/fonts/luciole-mono"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://codefont.dev/fonts/luciole-mono"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://codefont.dev/zh-cn/fonts/luciole-mono"/>
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://codefont.dev/zh-tw/fonts/luciole-mono"/>
+  </url>
+  <url>
     <loc>https://codefont.dev/de/fonts/maple-mono</loc>
     <xhtml:link rel="alternate" hreflang="de" href="https://codefont.dev/de/fonts/maple-mono"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://codefont.dev/fonts/maple-mono"/>
@@ -936,6 +960,18 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://codefont.dev/fonts/opendyslexic-mono"/>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://codefont.dev/zh-cn/fonts/opendyslexic-mono"/>
     <xhtml:link rel="alternate" hreflang="zh-TW" href="https://codefont.dev/zh-tw/fonts/opendyslexic-mono"/>
+  </url>
+  <url>
+    <loc>https://codefont.dev/de/fonts/openmono</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://codefont.dev/de/fonts/openmono"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://codefont.dev/fonts/openmono"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://codefont.dev/fr/fonts/openmono"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://codefont.dev/ja/fonts/openmono"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://codefont.dev/ko/fonts/openmono"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://codefont.dev/pt/fonts/openmono"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://codefont.dev/fonts/openmono"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://codefont.dev/zh-cn/fonts/openmono"/>
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://codefont.dev/zh-tw/fonts/openmono"/>
   </url>
   <url>
     <loc>https://codefont.dev/de/fonts/operator-mono</loc>
@@ -1814,6 +1850,18 @@
     <xhtml:link rel="alternate" hreflang="zh-TW" href="https://codefont.dev/zh-tw/fonts/hasklig"/>
   </url>
   <url>
+    <loc>https://codefont.dev/fonts/helix-mono</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://codefont.dev/de/fonts/helix-mono"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://codefont.dev/fonts/helix-mono"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://codefont.dev/fr/fonts/helix-mono"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://codefont.dev/ja/fonts/helix-mono"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://codefont.dev/ko/fonts/helix-mono"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://codefont.dev/pt/fonts/helix-mono"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://codefont.dev/fonts/helix-mono"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://codefont.dev/zh-cn/fonts/helix-mono"/>
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://codefont.dev/zh-tw/fonts/helix-mono"/>
+  </url>
+  <url>
     <loc>https://codefont.dev/fonts/ia-writer-mono</loc>
     <xhtml:link rel="alternate" hreflang="de" href="https://codefont.dev/de/fonts/ia-writer-mono"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://codefont.dev/fonts/ia-writer-mono"/>
@@ -2006,6 +2054,18 @@
     <xhtml:link rel="alternate" hreflang="zh-TW" href="https://codefont.dev/zh-tw/fonts/lucida-console"/>
   </url>
   <url>
+    <loc>https://codefont.dev/fonts/luciole-mono</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://codefont.dev/de/fonts/luciole-mono"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://codefont.dev/fonts/luciole-mono"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://codefont.dev/fr/fonts/luciole-mono"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://codefont.dev/ja/fonts/luciole-mono"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://codefont.dev/ko/fonts/luciole-mono"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://codefont.dev/pt/fonts/luciole-mono"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://codefont.dev/fonts/luciole-mono"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://codefont.dev/zh-cn/fonts/luciole-mono"/>
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://codefont.dev/zh-tw/fonts/luciole-mono"/>
+  </url>
+  <url>
     <loc>https://codefont.dev/fonts/maple-mono</loc>
     <xhtml:link rel="alternate" hreflang="de" href="https://codefont.dev/de/fonts/maple-mono"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://codefont.dev/fonts/maple-mono"/>
@@ -2196,6 +2256,18 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://codefont.dev/fonts/opendyslexic-mono"/>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://codefont.dev/zh-cn/fonts/opendyslexic-mono"/>
     <xhtml:link rel="alternate" hreflang="zh-TW" href="https://codefont.dev/zh-tw/fonts/opendyslexic-mono"/>
+  </url>
+  <url>
+    <loc>https://codefont.dev/fonts/openmono</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://codefont.dev/de/fonts/openmono"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://codefont.dev/fonts/openmono"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://codefont.dev/fr/fonts/openmono"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://codefont.dev/ja/fonts/openmono"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://codefont.dev/ko/fonts/openmono"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://codefont.dev/pt/fonts/openmono"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://codefont.dev/fonts/openmono"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://codefont.dev/zh-cn/fonts/openmono"/>
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://codefont.dev/zh-tw/fonts/openmono"/>
   </url>
   <url>
     <loc>https://codefont.dev/fonts/operator-mono</loc>
@@ -3014,6 +3086,18 @@
     <xhtml:link rel="alternate" hreflang="zh-TW" href="https://codefont.dev/zh-tw/fonts/hasklig"/>
   </url>
   <url>
+    <loc>https://codefont.dev/fr/fonts/helix-mono</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://codefont.dev/de/fonts/helix-mono"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://codefont.dev/fonts/helix-mono"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://codefont.dev/fr/fonts/helix-mono"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://codefont.dev/ja/fonts/helix-mono"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://codefont.dev/ko/fonts/helix-mono"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://codefont.dev/pt/fonts/helix-mono"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://codefont.dev/fonts/helix-mono"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://codefont.dev/zh-cn/fonts/helix-mono"/>
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://codefont.dev/zh-tw/fonts/helix-mono"/>
+  </url>
+  <url>
     <loc>https://codefont.dev/fr/fonts/ia-writer-mono</loc>
     <xhtml:link rel="alternate" hreflang="de" href="https://codefont.dev/de/fonts/ia-writer-mono"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://codefont.dev/fonts/ia-writer-mono"/>
@@ -3206,6 +3290,18 @@
     <xhtml:link rel="alternate" hreflang="zh-TW" href="https://codefont.dev/zh-tw/fonts/lucida-console"/>
   </url>
   <url>
+    <loc>https://codefont.dev/fr/fonts/luciole-mono</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://codefont.dev/de/fonts/luciole-mono"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://codefont.dev/fonts/luciole-mono"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://codefont.dev/fr/fonts/luciole-mono"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://codefont.dev/ja/fonts/luciole-mono"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://codefont.dev/ko/fonts/luciole-mono"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://codefont.dev/pt/fonts/luciole-mono"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://codefont.dev/fonts/luciole-mono"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://codefont.dev/zh-cn/fonts/luciole-mono"/>
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://codefont.dev/zh-tw/fonts/luciole-mono"/>
+  </url>
+  <url>
     <loc>https://codefont.dev/fr/fonts/maple-mono</loc>
     <xhtml:link rel="alternate" hreflang="de" href="https://codefont.dev/de/fonts/maple-mono"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://codefont.dev/fonts/maple-mono"/>
@@ -3396,6 +3492,18 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://codefont.dev/fonts/opendyslexic-mono"/>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://codefont.dev/zh-cn/fonts/opendyslexic-mono"/>
     <xhtml:link rel="alternate" hreflang="zh-TW" href="https://codefont.dev/zh-tw/fonts/opendyslexic-mono"/>
+  </url>
+  <url>
+    <loc>https://codefont.dev/fr/fonts/openmono</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://codefont.dev/de/fonts/openmono"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://codefont.dev/fonts/openmono"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://codefont.dev/fr/fonts/openmono"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://codefont.dev/ja/fonts/openmono"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://codefont.dev/ko/fonts/openmono"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://codefont.dev/pt/fonts/openmono"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://codefont.dev/fonts/openmono"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://codefont.dev/zh-cn/fonts/openmono"/>
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://codefont.dev/zh-tw/fonts/openmono"/>
   </url>
   <url>
     <loc>https://codefont.dev/fr/fonts/operator-mono</loc>
@@ -4418,6 +4526,18 @@
     <xhtml:link rel="alternate" hreflang="zh-TW" href="https://codefont.dev/zh-tw/fonts/hasklig"/>
   </url>
   <url>
+    <loc>https://codefont.dev/ja/fonts/helix-mono</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://codefont.dev/de/fonts/helix-mono"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://codefont.dev/fonts/helix-mono"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://codefont.dev/fr/fonts/helix-mono"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://codefont.dev/ja/fonts/helix-mono"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://codefont.dev/ko/fonts/helix-mono"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://codefont.dev/pt/fonts/helix-mono"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://codefont.dev/fonts/helix-mono"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://codefont.dev/zh-cn/fonts/helix-mono"/>
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://codefont.dev/zh-tw/fonts/helix-mono"/>
+  </url>
+  <url>
     <loc>https://codefont.dev/ja/fonts/ia-writer-mono</loc>
     <xhtml:link rel="alternate" hreflang="de" href="https://codefont.dev/de/fonts/ia-writer-mono"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://codefont.dev/fonts/ia-writer-mono"/>
@@ -4610,6 +4730,18 @@
     <xhtml:link rel="alternate" hreflang="zh-TW" href="https://codefont.dev/zh-tw/fonts/lucida-console"/>
   </url>
   <url>
+    <loc>https://codefont.dev/ja/fonts/luciole-mono</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://codefont.dev/de/fonts/luciole-mono"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://codefont.dev/fonts/luciole-mono"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://codefont.dev/fr/fonts/luciole-mono"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://codefont.dev/ja/fonts/luciole-mono"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://codefont.dev/ko/fonts/luciole-mono"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://codefont.dev/pt/fonts/luciole-mono"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://codefont.dev/fonts/luciole-mono"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://codefont.dev/zh-cn/fonts/luciole-mono"/>
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://codefont.dev/zh-tw/fonts/luciole-mono"/>
+  </url>
+  <url>
     <loc>https://codefont.dev/ja/fonts/maple-mono</loc>
     <xhtml:link rel="alternate" hreflang="de" href="https://codefont.dev/de/fonts/maple-mono"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://codefont.dev/fonts/maple-mono"/>
@@ -4800,6 +4932,18 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://codefont.dev/fonts/opendyslexic-mono"/>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://codefont.dev/zh-cn/fonts/opendyslexic-mono"/>
     <xhtml:link rel="alternate" hreflang="zh-TW" href="https://codefont.dev/zh-tw/fonts/opendyslexic-mono"/>
+  </url>
+  <url>
+    <loc>https://codefont.dev/ja/fonts/openmono</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://codefont.dev/de/fonts/openmono"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://codefont.dev/fonts/openmono"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://codefont.dev/fr/fonts/openmono"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://codefont.dev/ja/fonts/openmono"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://codefont.dev/ko/fonts/openmono"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://codefont.dev/pt/fonts/openmono"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://codefont.dev/fonts/openmono"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://codefont.dev/zh-cn/fonts/openmono"/>
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://codefont.dev/zh-tw/fonts/openmono"/>
   </url>
   <url>
     <loc>https://codefont.dev/ja/fonts/operator-mono</loc>
@@ -5726,6 +5870,18 @@
     <xhtml:link rel="alternate" hreflang="zh-TW" href="https://codefont.dev/zh-tw/fonts/hasklig"/>
   </url>
   <url>
+    <loc>https://codefont.dev/ko/fonts/helix-mono</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://codefont.dev/de/fonts/helix-mono"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://codefont.dev/fonts/helix-mono"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://codefont.dev/fr/fonts/helix-mono"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://codefont.dev/ja/fonts/helix-mono"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://codefont.dev/ko/fonts/helix-mono"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://codefont.dev/pt/fonts/helix-mono"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://codefont.dev/fonts/helix-mono"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://codefont.dev/zh-cn/fonts/helix-mono"/>
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://codefont.dev/zh-tw/fonts/helix-mono"/>
+  </url>
+  <url>
     <loc>https://codefont.dev/ko/fonts/ia-writer-mono</loc>
     <xhtml:link rel="alternate" hreflang="de" href="https://codefont.dev/de/fonts/ia-writer-mono"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://codefont.dev/fonts/ia-writer-mono"/>
@@ -5918,6 +6074,18 @@
     <xhtml:link rel="alternate" hreflang="zh-TW" href="https://codefont.dev/zh-tw/fonts/lucida-console"/>
   </url>
   <url>
+    <loc>https://codefont.dev/ko/fonts/luciole-mono</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://codefont.dev/de/fonts/luciole-mono"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://codefont.dev/fonts/luciole-mono"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://codefont.dev/fr/fonts/luciole-mono"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://codefont.dev/ja/fonts/luciole-mono"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://codefont.dev/ko/fonts/luciole-mono"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://codefont.dev/pt/fonts/luciole-mono"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://codefont.dev/fonts/luciole-mono"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://codefont.dev/zh-cn/fonts/luciole-mono"/>
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://codefont.dev/zh-tw/fonts/luciole-mono"/>
+  </url>
+  <url>
     <loc>https://codefont.dev/ko/fonts/maple-mono</loc>
     <xhtml:link rel="alternate" hreflang="de" href="https://codefont.dev/de/fonts/maple-mono"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://codefont.dev/fonts/maple-mono"/>
@@ -6108,6 +6276,18 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://codefont.dev/fonts/opendyslexic-mono"/>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://codefont.dev/zh-cn/fonts/opendyslexic-mono"/>
     <xhtml:link rel="alternate" hreflang="zh-TW" href="https://codefont.dev/zh-tw/fonts/opendyslexic-mono"/>
+  </url>
+  <url>
+    <loc>https://codefont.dev/ko/fonts/openmono</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://codefont.dev/de/fonts/openmono"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://codefont.dev/fonts/openmono"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://codefont.dev/fr/fonts/openmono"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://codefont.dev/ja/fonts/openmono"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://codefont.dev/ko/fonts/openmono"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://codefont.dev/pt/fonts/openmono"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://codefont.dev/fonts/openmono"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://codefont.dev/zh-cn/fonts/openmono"/>
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://codefont.dev/zh-tw/fonts/openmono"/>
   </url>
   <url>
     <loc>https://codefont.dev/ko/fonts/operator-mono</loc>
@@ -7046,6 +7226,18 @@
     <xhtml:link rel="alternate" hreflang="zh-TW" href="https://codefont.dev/zh-tw/fonts/hasklig"/>
   </url>
   <url>
+    <loc>https://codefont.dev/pt/fonts/helix-mono</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://codefont.dev/de/fonts/helix-mono"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://codefont.dev/fonts/helix-mono"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://codefont.dev/fr/fonts/helix-mono"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://codefont.dev/ja/fonts/helix-mono"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://codefont.dev/ko/fonts/helix-mono"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://codefont.dev/pt/fonts/helix-mono"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://codefont.dev/fonts/helix-mono"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://codefont.dev/zh-cn/fonts/helix-mono"/>
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://codefont.dev/zh-tw/fonts/helix-mono"/>
+  </url>
+  <url>
     <loc>https://codefont.dev/pt/fonts/ia-writer-mono</loc>
     <xhtml:link rel="alternate" hreflang="de" href="https://codefont.dev/de/fonts/ia-writer-mono"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://codefont.dev/fonts/ia-writer-mono"/>
@@ -7238,6 +7430,18 @@
     <xhtml:link rel="alternate" hreflang="zh-TW" href="https://codefont.dev/zh-tw/fonts/lucida-console"/>
   </url>
   <url>
+    <loc>https://codefont.dev/pt/fonts/luciole-mono</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://codefont.dev/de/fonts/luciole-mono"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://codefont.dev/fonts/luciole-mono"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://codefont.dev/fr/fonts/luciole-mono"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://codefont.dev/ja/fonts/luciole-mono"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://codefont.dev/ko/fonts/luciole-mono"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://codefont.dev/pt/fonts/luciole-mono"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://codefont.dev/fonts/luciole-mono"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://codefont.dev/zh-cn/fonts/luciole-mono"/>
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://codefont.dev/zh-tw/fonts/luciole-mono"/>
+  </url>
+  <url>
     <loc>https://codefont.dev/pt/fonts/maple-mono</loc>
     <xhtml:link rel="alternate" hreflang="de" href="https://codefont.dev/de/fonts/maple-mono"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://codefont.dev/fonts/maple-mono"/>
@@ -7428,6 +7632,18 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://codefont.dev/fonts/opendyslexic-mono"/>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://codefont.dev/zh-cn/fonts/opendyslexic-mono"/>
     <xhtml:link rel="alternate" hreflang="zh-TW" href="https://codefont.dev/zh-tw/fonts/opendyslexic-mono"/>
+  </url>
+  <url>
+    <loc>https://codefont.dev/pt/fonts/openmono</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://codefont.dev/de/fonts/openmono"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://codefont.dev/fonts/openmono"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://codefont.dev/fr/fonts/openmono"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://codefont.dev/ja/fonts/openmono"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://codefont.dev/ko/fonts/openmono"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://codefont.dev/pt/fonts/openmono"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://codefont.dev/fonts/openmono"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://codefont.dev/zh-cn/fonts/openmono"/>
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://codefont.dev/zh-tw/fonts/openmono"/>
   </url>
   <url>
     <loc>https://codefont.dev/pt/fonts/operator-mono</loc>
@@ -8366,6 +8582,18 @@
     <xhtml:link rel="alternate" hreflang="zh-TW" href="https://codefont.dev/zh-tw/fonts/hasklig"/>
   </url>
   <url>
+    <loc>https://codefont.dev/zh-cn/fonts/helix-mono</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://codefont.dev/de/fonts/helix-mono"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://codefont.dev/fonts/helix-mono"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://codefont.dev/fr/fonts/helix-mono"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://codefont.dev/ja/fonts/helix-mono"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://codefont.dev/ko/fonts/helix-mono"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://codefont.dev/pt/fonts/helix-mono"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://codefont.dev/fonts/helix-mono"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://codefont.dev/zh-cn/fonts/helix-mono"/>
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://codefont.dev/zh-tw/fonts/helix-mono"/>
+  </url>
+  <url>
     <loc>https://codefont.dev/zh-cn/fonts/ia-writer-mono</loc>
     <xhtml:link rel="alternate" hreflang="de" href="https://codefont.dev/de/fonts/ia-writer-mono"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://codefont.dev/fonts/ia-writer-mono"/>
@@ -8558,6 +8786,18 @@
     <xhtml:link rel="alternate" hreflang="zh-TW" href="https://codefont.dev/zh-tw/fonts/lucida-console"/>
   </url>
   <url>
+    <loc>https://codefont.dev/zh-cn/fonts/luciole-mono</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://codefont.dev/de/fonts/luciole-mono"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://codefont.dev/fonts/luciole-mono"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://codefont.dev/fr/fonts/luciole-mono"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://codefont.dev/ja/fonts/luciole-mono"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://codefont.dev/ko/fonts/luciole-mono"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://codefont.dev/pt/fonts/luciole-mono"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://codefont.dev/fonts/luciole-mono"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://codefont.dev/zh-cn/fonts/luciole-mono"/>
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://codefont.dev/zh-tw/fonts/luciole-mono"/>
+  </url>
+  <url>
     <loc>https://codefont.dev/zh-cn/fonts/maple-mono</loc>
     <xhtml:link rel="alternate" hreflang="de" href="https://codefont.dev/de/fonts/maple-mono"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://codefont.dev/fonts/maple-mono"/>
@@ -8748,6 +8988,18 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://codefont.dev/fonts/opendyslexic-mono"/>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://codefont.dev/zh-cn/fonts/opendyslexic-mono"/>
     <xhtml:link rel="alternate" hreflang="zh-TW" href="https://codefont.dev/zh-tw/fonts/opendyslexic-mono"/>
+  </url>
+  <url>
+    <loc>https://codefont.dev/zh-cn/fonts/openmono</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://codefont.dev/de/fonts/openmono"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://codefont.dev/fonts/openmono"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://codefont.dev/fr/fonts/openmono"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://codefont.dev/ja/fonts/openmono"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://codefont.dev/ko/fonts/openmono"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://codefont.dev/pt/fonts/openmono"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://codefont.dev/fonts/openmono"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://codefont.dev/zh-cn/fonts/openmono"/>
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://codefont.dev/zh-tw/fonts/openmono"/>
   </url>
   <url>
     <loc>https://codefont.dev/zh-cn/fonts/operator-mono</loc>
@@ -9674,6 +9926,18 @@
     <xhtml:link rel="alternate" hreflang="zh-TW" href="https://codefont.dev/zh-tw/fonts/hasklig"/>
   </url>
   <url>
+    <loc>https://codefont.dev/zh-tw/fonts/helix-mono</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://codefont.dev/de/fonts/helix-mono"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://codefont.dev/fonts/helix-mono"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://codefont.dev/fr/fonts/helix-mono"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://codefont.dev/ja/fonts/helix-mono"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://codefont.dev/ko/fonts/helix-mono"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://codefont.dev/pt/fonts/helix-mono"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://codefont.dev/fonts/helix-mono"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://codefont.dev/zh-cn/fonts/helix-mono"/>
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://codefont.dev/zh-tw/fonts/helix-mono"/>
+  </url>
+  <url>
     <loc>https://codefont.dev/zh-tw/fonts/ia-writer-mono</loc>
     <xhtml:link rel="alternate" hreflang="de" href="https://codefont.dev/de/fonts/ia-writer-mono"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://codefont.dev/fonts/ia-writer-mono"/>
@@ -9866,6 +10130,18 @@
     <xhtml:link rel="alternate" hreflang="zh-TW" href="https://codefont.dev/zh-tw/fonts/lucida-console"/>
   </url>
   <url>
+    <loc>https://codefont.dev/zh-tw/fonts/luciole-mono</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://codefont.dev/de/fonts/luciole-mono"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://codefont.dev/fonts/luciole-mono"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://codefont.dev/fr/fonts/luciole-mono"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://codefont.dev/ja/fonts/luciole-mono"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://codefont.dev/ko/fonts/luciole-mono"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://codefont.dev/pt/fonts/luciole-mono"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://codefont.dev/fonts/luciole-mono"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://codefont.dev/zh-cn/fonts/luciole-mono"/>
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://codefont.dev/zh-tw/fonts/luciole-mono"/>
+  </url>
+  <url>
     <loc>https://codefont.dev/zh-tw/fonts/maple-mono</loc>
     <xhtml:link rel="alternate" hreflang="de" href="https://codefont.dev/de/fonts/maple-mono"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://codefont.dev/fonts/maple-mono"/>
@@ -10056,6 +10332,18 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://codefont.dev/fonts/opendyslexic-mono"/>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://codefont.dev/zh-cn/fonts/opendyslexic-mono"/>
     <xhtml:link rel="alternate" hreflang="zh-TW" href="https://codefont.dev/zh-tw/fonts/opendyslexic-mono"/>
+  </url>
+  <url>
+    <loc>https://codefont.dev/zh-tw/fonts/openmono</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://codefont.dev/de/fonts/openmono"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://codefont.dev/fonts/openmono"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://codefont.dev/fr/fonts/openmono"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://codefont.dev/ja/fonts/openmono"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://codefont.dev/ko/fonts/openmono"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://codefont.dev/pt/fonts/openmono"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://codefont.dev/fonts/openmono"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://codefont.dev/zh-cn/fonts/openmono"/>
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://codefont.dev/zh-tw/fonts/openmono"/>
   </url>
   <url>
     <loc>https://codefont.dev/zh-tw/fonts/operator-mono</loc>

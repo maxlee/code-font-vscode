@@ -7,7 +7,7 @@
     <description>Find and apply monospace coding fonts in VS Code. CodeFont verifies installed fonts, saves favorites, and manages editor and terminal font settings locally.</description>
     <language>en</language>
     <atom:link href="https://codefont.dev/feed.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Tue, 24 Nov 2026 01:52:49 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 03:57:36 GMT</lastBuildDate>
 
     <item>
       <title>VS Code Font Manager — Find &amp; Apply Coding Fonts</title>
@@ -22,9 +22,9 @@
       <guid isPermaLink="true">https://codefont.dev/about</guid>
     </item>
     <item>
-      <title>Best Coding Fonts — 95 Free &amp; Paid Programming Fonts</title>
+      <title>Best Coding Fonts — 98 Free &amp; Paid Programming Fonts</title>
       <link>https://codefont.dev/best-coding-fonts</link>
-      <description>Browse 95 coding fonts for VS Code: 80 free and system families, 15 paid, 25 with programming ligatures, plus filterable cards and setup links.</description>
+      <description>Browse 98 coding fonts for VS Code: 83 free and system families, 15 paid, 26 with programming ligatures, plus filterable cards and setup links.</description>
       <guid isPermaLink="true">https://codefont.dev/best-coding-fonts</guid>
     </item>
     <item>
@@ -46,9 +46,9 @@
       <guid isPermaLink="true">https://codefont.dev/de/about</guid>
     </item>
     <item>
-      <title>Die besten Programmierschriften — 95 kostenlose und kostenpflichtige Schriften</title>
+      <title>Die besten Programmierschriften — 98 kostenlose und kostenpflichtige Schriften</title>
       <link>https://codefont.dev/de/best-coding-fonts</link>
-      <description>Entdecke 95 Schriften für VS Code. 80 sind kostenlos oder mitgeliefert, 15 kostenpflichtig und 25 bieten Programmierligaturen. Mit Filtern und Anleitungen.</description>
+      <description>Entdecke 98 Schriften für VS Code. 83 sind kostenlos oder mitgeliefert, 15 kostenpflichtig und 26 bieten Programmierligaturen. Mit Filtern und Anleitungen.</description>
       <guid isPermaLink="true">https://codefont.dev/de/best-coding-fonts</guid>
     </item>
     <item>
@@ -58,9 +58,9 @@
       <guid isPermaLink="true">https://codefont.dev/de/contact</guid>
     </item>
     <item>
-      <title>Schriftgalerie — 95 Monospace-Schriften für Code in ihrer eigenen Schrift</title>
+      <title>Schriftgalerie — 98 Monospace-Schriften für Code in ihrer eigenen Schrift</title>
       <link>https://codefont.dev/de/fonts</link>
-      <description>Entdecke 95 Monospace-Schriften in ihrem eigenen Schriftbild. Gib eigenen Text ein, prüfe die Ligaturunterstützung und kopiere die Einstellungen für VS Code.</description>
+      <description>Entdecke 98 Monospace-Schriften in ihrem eigenen Schriftbild. Gib eigenen Text ein, prüfe die Ligaturunterstützung und kopiere die Einstellungen für VS Code.</description>
       <guid isPermaLink="true">https://codefont.dev/de/fonts</guid>
     </item>
     <item>
@@ -292,6 +292,12 @@
       <guid isPermaLink="true">https://codefont.dev/de/fonts/hasklig</guid>
     </item>
     <item>
+      <title>Helix Mono – Schriftprobe und Download</title>
+      <link>https://codefont.dev/de/fonts/helix-mono</link>
+      <description>Helix Mono — HelixDB gab dem r aus JetBrains Mono NL ein gerades Ende und zog den Schweif des Q aus der Innenfläche. Jede der sechs Stärken hat eine Kursive.</description>
+      <guid isPermaLink="true">https://codefont.dev/de/fonts/helix-mono</guid>
+    </item>
+    <item>
       <title>iA Writer Mono – Schriftprobe und Download</title>
       <link>https://codefont.dev/de/fonts/ia-writer-mono</link>
       <description>iA Writer Mono — Eine fürs Schreiben optimierte Festbreitenschrift. Probiere die Schrift aus und kopiere die Einstellungen für VS Code.</description>
@@ -388,6 +394,12 @@
       <guid isPermaLink="true">https://codefont.dev/de/fonts/lucida-console</guid>
     </item>
     <item>
+      <title>Luciole Mono – Schriftprobe und Download</title>
+      <link>https://codefont.dev/de/fonts/luciole-mono</link>
+      <description>Luciole Mono — Luciole für Sehbehinderte als Festbreitenschrift. Alle vier Schnitte haben eine durchstrichene Null und Serifen an i, j und l.</description>
+      <guid isPermaLink="true">https://codefont.dev/de/fonts/luciole-mono</guid>
+    </item>
+    <item>
       <title>Maple Mono – Schriftprobe und Download</title>
       <link>https://codefont.dev/de/fonts/maple-mono</link>
       <description>Maple Mono — Abgerundete Festbreitenschrift mit Programmierligaturen. NF ergänzt Terminal-Symbole, CN ergänzt chinesische Schriftzeichen.</description>
@@ -462,7 +474,7 @@
     <item>
       <title>Nordwand Mono – Schriftprobe und Download</title>
       <link>https://codefont.dev/de/fonts/nordwand-mono</link>
-      <description>Nordwand Mono — Kompakte Festbreitenschrift für Entwickler mit optionalen, zurückhaltenden Ligaturen.</description>
+      <description>Nordwand Mono — Kompakte Schrift nach Schweizer Vorbildern mit neun Strichstärken, echten Kursiven und zwei Pfeilligaturen für -&gt; und =&gt;.</description>
       <guid isPermaLink="true">https://codefont.dev/de/fonts/nordwand-mono</guid>
     </item>
     <item>
@@ -482,6 +494,12 @@
       <link>https://codefont.dev/de/fonts/opendyslexic-mono</link>
       <description>OpenDyslexic Mono — Eine Schrift speziell für Menschen mit Legasthenie. Probiere die Schrift aus und kopiere die Einstellungen für VS Code.</description>
       <guid isPermaLink="true">https://codefont.dev/de/fonts/opendyslexic-mono</guid>
+    </item>
+    <item>
+      <title>OpenMono – Schriftprobe und Download</title>
+      <link>https://codefont.dev/de/fonts/openmono</link>
+      <description>OpenMono — Anomalys Iosevka für OpenCode hat 9 Strichstärken, 5 Breiten und 55 Code-Ligaturen. Nerd ergänzt Terminalsymbole, Kinky ändert 11 Zeichenformen.</description>
+      <guid isPermaLink="true">https://codefont.dev/de/fonts/openmono</guid>
     </item>
     <item>
       <title>Operator Mono – Schriftprobe und Download</title>
@@ -688,9 +706,9 @@
       <guid isPermaLink="true">https://codefont.dev/de/terms</guid>
     </item>
     <item>
-      <title>Coding Font Gallery — 95 Monospace Fonts in Their Own Type</title>
+      <title>Coding Font Gallery — 98 Monospace Fonts in Their Own Type</title>
       <link>https://codefont.dev/fonts</link>
-      <description>Browse 95 monospace coding fonts shown in their own type. Each specimen page has a type-your-own sample, ligature support details and a VS Code setup snippet.</description>
+      <description>Browse 98 monospace coding fonts shown in their own type. Each specimen page has a type-your-own sample, ligature support details and a VS Code setup snippet.</description>
       <guid isPermaLink="true">https://codefont.dev/fonts</guid>
     </item>
     <item>
@@ -922,6 +940,12 @@
       <guid isPermaLink="true">https://codefont.dev/fonts/hasklig</guid>
     </item>
     <item>
+      <title>Helix Mono Font — Specimen &amp; Download</title>
+      <link>https://codefont.dev/fonts/helix-mono</link>
+      <description>Helix Mono: HelixDB gave the r in JetBrains Mono NL a square end and moved the tail of Q clear of its counter. All six weights have italics.</description>
+      <guid isPermaLink="true">https://codefont.dev/fonts/helix-mono</guid>
+    </item>
+    <item>
       <title>iA Writer Mono Font — Specimen &amp; Download</title>
       <link>https://codefont.dev/fonts/ia-writer-mono</link>
       <description>iA Writer Mono: A monospace font optimized for writing. See a live specimen and copy the VS Code font setting.</description>
@@ -1018,6 +1042,12 @@
       <guid isPermaLink="true">https://codefont.dev/fonts/lucida-console</guid>
     </item>
     <item>
+      <title>Luciole Mono Font — Specimen &amp; Download</title>
+      <link>https://codefont.dev/fonts/luciole-mono</link>
+      <description>Luciole Mono: A four-style monospace adaptation of Luciole for low-vision readers. A slashed zero and serifs on i, j and l help tell similar characters apart.</description>
+      <guid isPermaLink="true">https://codefont.dev/fonts/luciole-mono</guid>
+    </item>
+    <item>
       <title>Maple Mono Font — Specimen, Ligatures &amp; Download</title>
       <link>https://codefont.dev/fonts/maple-mono</link>
       <description>Maple Mono: Rounded monospace with programming ligatures. The NF build adds terminal icons and the CN build adds Chinese glyphs.</description>
@@ -1092,7 +1122,7 @@
     <item>
       <title>Nordwand Mono Font — Specimen, Ligatures &amp; Download</title>
       <link>https://codefont.dev/fonts/nordwand-mono</link>
-      <description>Nordwand Mono: A compact monospace for developers, with optional minimal ligatures. See a live specimen and copy the VS Code font setting.</description>
+      <description>Nordwand Mono: A compact Swiss-inspired monospace with nine weights, true italics and two arrow ligatures for -&gt; and =&gt;.</description>
       <guid isPermaLink="true">https://codefont.dev/fonts/nordwand-mono</guid>
     </item>
     <item>
@@ -1112,6 +1142,12 @@
       <link>https://codefont.dev/fonts/opendyslexic-mono</link>
       <description>OpenDyslexic Mono: A font designed specifically for people with dyslexia. See a live specimen and copy the VS Code font setting.</description>
       <guid isPermaLink="true">https://codefont.dev/fonts/opendyslexic-mono</guid>
+    </item>
+    <item>
+      <title>OpenMono Font — Specimen, Ligatures &amp; Download</title>
+      <link>https://codefont.dev/fonts/openmono</link>
+      <description>OpenMono: Anomaly’s Iosevka build for OpenCode has 9 weights, 5 widths and 55 code ligatures. Nerd adds terminal icons and Kinky changes 11 letterforms.</description>
+      <guid isPermaLink="true">https://codefont.dev/fonts/openmono</guid>
     </item>
     <item>
       <title>Operator Mono Font — Specimen &amp; Download</title>
@@ -1276,9 +1312,9 @@
       <guid isPermaLink="true">https://codefont.dev/fr/about</guid>
     </item>
     <item>
-      <title>Les meilleures polices de programmation — 95 familles gratuites et payantes</title>
+      <title>Les meilleures polices de programmation — 98 familles gratuites et payantes</title>
       <link>https://codefont.dev/fr/best-coding-fonts</link>
-      <description>Comparez 95 polices pour VS Code. 80 sont gratuites ou fournies avec le système, 15 sont payantes et 25 offrent des ligatures. Filtres et guides d’installation inclus.</description>
+      <description>Comparez 98 polices pour VS Code. 83 sont gratuites ou fournies avec le système, 15 sont payantes et 26 offrent des ligatures. Filtres et guides d’installation inclus.</description>
       <guid isPermaLink="true">https://codefont.dev/fr/best-coding-fonts</guid>
     </item>
     <item>
@@ -1288,9 +1324,9 @@
       <guid isPermaLink="true">https://codefont.dev/fr/contact</guid>
     </item>
     <item>
-      <title>Galerie de polices de programmation — 95 familles à chasse fixe</title>
+      <title>Galerie de polices de programmation — 98 familles à chasse fixe</title>
       <link>https://codefont.dev/fr/fonts</link>
-      <description>Comparez 95 polices dans leur propre dessin. Chaque spécimen vous permet de saisir du texte, de vérifier les ligatures et de copier la configuration pour VS Code.</description>
+      <description>Comparez 98 polices dans leur propre dessin. Chaque spécimen vous permet de saisir du texte, de vérifier les ligatures et de copier la configuration pour VS Code.</description>
       <guid isPermaLink="true">https://codefont.dev/fr/fonts</guid>
     </item>
     <item>
@@ -1522,6 +1558,12 @@
       <guid isPermaLink="true">https://codefont.dev/fr/fonts/hasklig</guid>
     </item>
     <item>
+      <title>Helix Mono – spécimen et téléchargement</title>
+      <link>https://codefont.dev/fr/fonts/helix-mono</link>
+      <description>Helix Mono — HelixDB a redessiné le r de JetBrains Mono NL avec un bout carré et dégagé la queue du Q. Les six graisses ont chacune une italique.</description>
+      <guid isPermaLink="true">https://codefont.dev/fr/fonts/helix-mono</guid>
+    </item>
+    <item>
       <title>iA Writer Mono – spécimen et téléchargement</title>
       <link>https://codefont.dev/fr/fonts/ia-writer-mono</link>
       <description>iA Writer Mono — Une police à chasse fixe optimisée pour la rédaction. Testez la police et copiez les réglages pour VS Code.</description>
@@ -1618,6 +1660,12 @@
       <guid isPermaLink="true">https://codefont.dev/fr/fonts/lucida-console</guid>
     </item>
     <item>
+      <title>Luciole Mono – spécimen et téléchargement</title>
+      <link>https://codefont.dev/fr/fonts/luciole-mono</link>
+      <description>Luciole Mono — Luciole, conçue pour les lecteurs malvoyants, adaptée à chasse fixe en quatre styles. Le zéro est barré et les i, j et l ont des empattements.</description>
+      <guid isPermaLink="true">https://codefont.dev/fr/fonts/luciole-mono</guid>
+    </item>
+    <item>
       <title>Maple Mono – spécimen et téléchargement</title>
       <link>https://codefont.dev/fr/fonts/maple-mono</link>
       <description>Maple Mono — Police à chasse fixe avec ligatures. NF ajoute des icônes de terminal et CN des caractères chinois.</description>
@@ -1692,7 +1740,7 @@
     <item>
       <title>Nordwand Mono – spécimen et téléchargement</title>
       <link>https://codefont.dev/fr/fonts/nordwand-mono</link>
-      <description>Nordwand Mono — Une police compacte à chasse fixe pour le développement, avec ligatures discrètes facultatives.</description>
+      <description>Nordwand Mono — D’inspiration suisse, cette police compacte offre neuf graisses, de véritables italiques et deux ligatures en forme de flèche pour -&gt; et =&gt;.</description>
       <guid isPermaLink="true">https://codefont.dev/fr/fonts/nordwand-mono</guid>
     </item>
     <item>
@@ -1712,6 +1760,12 @@
       <link>https://codefont.dev/fr/fonts/opendyslexic-mono</link>
       <description>OpenDyslexic Mono — Une police conçue pour les personnes dyslexiques. Testez la police et copiez les réglages pour VS Code.</description>
       <guid isPermaLink="true">https://codefont.dev/fr/fonts/opendyslexic-mono</guid>
+    </item>
+    <item>
+      <title>OpenMono – spécimen et téléchargement</title>
+      <link>https://codefont.dev/fr/fonts/openmono</link>
+      <description>OpenMono — Iosevka adaptée par Anomaly pour OpenCode en 9 graisses et 5 largeurs, avec 55 ligatures. Nerd ajoute des icônes de terminal, Kinky change 11 formes.</description>
+      <guid isPermaLink="true">https://codefont.dev/fr/fonts/openmono</guid>
     </item>
     <item>
       <title>Operator Mono – spécimen et téléchargement</title>
@@ -1972,9 +2026,9 @@
       <guid isPermaLink="true">https://codefont.dev/ja/about</guid>
     </item>
     <item>
-      <title>おすすめのコーディング用フォント — 無料・有料の 95 書体</title>
+      <title>おすすめのコーディング用フォント — 無料・有料の 98 書体</title>
       <link>https://codefont.dev/ja/best-coding-fonts</link>
-      <description>VS Code で使える等幅フォント 95 種類を掲載。無料・システム標準が 80 種類、有料が 15 種類で、25 種類はプログラミング合字に対応。条件で絞り込み、設定方法も確認できます。</description>
+      <description>VS Code で使える等幅フォント 98 種類を掲載。無料・システム標準が 83 種類、有料が 15 種類で、26 種類はプログラミング合字に対応。条件で絞り込み、設定方法も確認できます。</description>
       <guid isPermaLink="true">https://codefont.dev/ja/best-coding-fonts</guid>
     </item>
     <item>
@@ -1984,9 +2038,9 @@
       <guid isPermaLink="true">https://codefont.dev/ja/contact</guid>
     </item>
     <item>
-      <title>コーディング用フォントギャラリー — 95 種類の等幅フォントを見比べる</title>
+      <title>コーディング用フォントギャラリー — 98 種類の等幅フォントを見比べる</title>
       <link>https://codefont.dev/ja/fonts</link>
-      <description>95 種類の等幅フォントを実際の書体で表示。各見本で文字を入力し、合字の対応状況を確認して VS Code 用の設定をコピーできます。</description>
+      <description>98 種類の等幅フォントを実際の書体で表示。各見本で文字を入力し、合字の対応状況を確認して VS Code 用の設定をコピーできます。</description>
       <guid isPermaLink="true">https://codefont.dev/ja/fonts</guid>
     </item>
     <item>
@@ -2218,6 +2272,12 @@
       <guid isPermaLink="true">https://codefont.dev/ja/fonts/hasklig</guid>
     </item>
     <item>
+      <title>Helix Mono のフォント見本とダウンロード</title>
+      <link>https://codefont.dev/ja/fonts/helix-mono</link>
+      <description>Helix Mono — HelixDB が JetBrains Mono NL を基に、小文字 r の先端を平らにし、大文字 Q の尾が内側にかからないように調整した書体。6 つのウェイトすべてにイタリックがある。 文字見本を試し、VS Code のフォント設定をコピーできます。</description>
+      <guid isPermaLink="true">https://codefont.dev/ja/fonts/helix-mono</guid>
+    </item>
+    <item>
       <title>iA Writer Mono のフォント見本とダウンロード</title>
       <link>https://codefont.dev/ja/fonts/ia-writer-mono</link>
       <description>iA Writer Mono — 文章を書くために最適化された等幅フォント。 文字見本を試し、VS Code のフォント設定をコピーできます。</description>
@@ -2314,6 +2374,12 @@
       <guid isPermaLink="true">https://codefont.dev/ja/fonts/lucida-console</guid>
     </item>
     <item>
+      <title>Luciole Mono のフォント見本とダウンロード</title>
+      <link>https://codefont.dev/ja/fonts/luciole-mono</link>
+      <description>Luciole Mono — 弱視の読者向け書体 Luciole を独自に等幅化。斜線入りの 0 とセリフ付きの i、j、l がコード中の文字を見分けやすくする。標準、太字、斜体、太字斜体の4書体。 文字見本を試し、VS Code のフォント設定をコピーできます。</description>
+      <guid isPermaLink="true">https://codefont.dev/ja/fonts/luciole-mono</guid>
+    </item>
+    <item>
       <title>Maple Mono のフォント見本とダウンロード</title>
       <link>https://codefont.dev/ja/fonts/maple-mono</link>
       <description>Maple Mono — 角の丸い等幅書体で、プログラミング用の合字を備えます。NF 版は端末アイコン、CN 版は中国語の字形を追加します。 文字見本を試し、VS Code のフォント設定をコピーできます。</description>
@@ -2388,7 +2454,7 @@
     <item>
       <title>Nordwand Mono のフォント見本とダウンロード</title>
       <link>https://codefont.dev/ja/fonts/nordwand-mono</link>
-      <description>Nordwand Mono — 少ない合字を任意で使える、開発者向けのコンパクトな等幅フォント。 文字見本を試し、VS Code のフォント設定をコピーできます。</description>
+      <description>Nordwand Mono — スイスの書体に着想を得たコンパクトな等幅フォント。9 つのウェイトと専用のイタリックを備え、-&gt; と =&gt; を矢印の合字で表示できる。 文字見本を試し、VS Code のフォント設定をコピーできます。</description>
       <guid isPermaLink="true">https://codefont.dev/ja/fonts/nordwand-mono</guid>
     </item>
     <item>
@@ -2408,6 +2474,12 @@
       <link>https://codefont.dev/ja/fonts/opendyslexic-mono</link>
       <description>OpenDyslexic Mono — ディスレクシアのある読者向けに設計された書体。 文字見本を試し、VS Code のフォント設定をコピーできます。</description>
       <guid isPermaLink="true">https://codefont.dev/ja/fonts/opendyslexic-mono</guid>
+    </item>
+    <item>
+      <title>OpenMono のフォント見本とダウンロード</title>
+      <link>https://codefont.dev/ja/fonts/openmono</link>
+      <description>OpenMono — Anomaly が OpenCode 向けに Iosevka をカスタマイズした書体。9 ウェイト、5 種類の字幅、55 種類のコード用合字を収録。Nerd 版は端末用アイコンを追加し、Kinky 版は 11 個の字形を変更している。</description>
+      <guid isPermaLink="true">https://codefont.dev/ja/fonts/openmono</guid>
     </item>
     <item>
       <title>Operator Mono のフォント見本とダウンロード</title>
@@ -2626,9 +2698,9 @@
       <guid isPermaLink="true">https://codefont.dev/ko/about</guid>
     </item>
     <item>
-      <title>추천 코딩 글꼴 — 무료 및 유료 글꼴 95종</title>
+      <title>추천 코딩 글꼴 — 무료 및 유료 글꼴 98종</title>
       <link>https://codefont.dev/ko/best-coding-fonts</link>
-      <description>VS Code용 코딩 글꼴 95종을 살펴보세요. 무료 또는 시스템 제공 글꼴 80종, 유료 글꼴 15종이며, 25종이 합자를 지원합니다. 필터와 설치 가이드도 제공합니다.</description>
+      <description>VS Code용 코딩 글꼴 98종을 살펴보세요. 무료 또는 시스템 제공 글꼴 83종, 유료 글꼴 15종이며, 26종이 합자를 지원합니다. 필터와 설치 가이드도 제공합니다.</description>
       <guid isPermaLink="true">https://codefont.dev/ko/best-coding-fonts</guid>
     </item>
     <item>
@@ -2638,9 +2710,9 @@
       <guid isPermaLink="true">https://codefont.dev/ko/contact</guid>
     </item>
     <item>
-      <title>코딩 글꼴 갤러리 — 고정폭 글꼴 95종의 실제 모양 비교</title>
+      <title>코딩 글꼴 갤러리 — 고정폭 글꼴 98종의 실제 모양 비교</title>
       <link>https://codefont.dev/ko/fonts</link>
-      <description>고정폭 코딩 글꼴 95종의 실제 모양을 비교하세요. 각 글꼴 페이지에서 직접 글자를 입력하고 합자 지원 여부를 확인하거나 VS Code 설정을 복사할 수 있습니다.</description>
+      <description>고정폭 코딩 글꼴 98종의 실제 모양을 비교하세요. 각 글꼴 페이지에서 직접 글자를 입력하고 합자 지원 여부를 확인하거나 VS Code 설정을 복사할 수 있습니다.</description>
       <guid isPermaLink="true">https://codefont.dev/ko/fonts</guid>
     </item>
     <item>
@@ -2872,6 +2944,12 @@
       <guid isPermaLink="true">https://codefont.dev/ko/fonts/hasklig</guid>
     </item>
     <item>
+      <title>Helix Mono 코딩 글꼴 견본 및 다운로드</title>
+      <link>https://codefont.dev/ko/fonts/helix-mono</link>
+      <description>Helix Mono — HelixDB가 JetBrains Mono NL을 바탕으로 소문자 r의 끝을 평평하게 다듬고 대문자 Q의 꼬리가 안쪽 공간과 겹치지 않게 조정했다. 여섯 굵기마다 이탤릭체가 있다. 견본을 살펴보고 VS Code 글꼴 설정을 복사하세요.</description>
+      <guid isPermaLink="true">https://codefont.dev/ko/fonts/helix-mono</guid>
+    </item>
+    <item>
       <title>iA Writer Mono 코딩 글꼴 견본 및 다운로드</title>
       <link>https://codefont.dev/ko/fonts/ia-writer-mono</link>
       <description>iA Writer Mono — 글쓰기에 최적화된 고정폭 글꼴. 견본을 살펴보고 VS Code 글꼴 설정을 복사하세요.</description>
@@ -2968,6 +3046,12 @@
       <guid isPermaLink="true">https://codefont.dev/ko/fonts/lucida-console</guid>
     </item>
     <item>
+      <title>Luciole Mono 코딩 글꼴 견본 및 다운로드</title>
+      <link>https://codefont.dev/ko/fonts/luciole-mono</link>
+      <description>Luciole Mono — 저시력 독자를 위한 Luciole을 독립적으로 고정폭 글꼴로 다듬었다. 숫자 0의 빗금과 소문자 i, j, l의 세리프가 코드에서 글자를 구분하는 데 도움을 준다. 보통체, 굵은체, 이탤릭체, 굵은 이탤릭체를 제공한다.</description>
+      <guid isPermaLink="true">https://codefont.dev/ko/fonts/luciole-mono</guid>
+    </item>
+    <item>
       <title>Maple Mono 코딩 글꼴 견본 및 다운로드</title>
       <link>https://codefont.dev/ko/fonts/maple-mono</link>
       <description>Maple Mono — 둥근 모서리와 코딩용 합자가 특징인 고정폭 글꼴입니다. NF 버전에는 터미널 아이콘이, CN 버전에는 중국어 글리프가 추가됩니다. 견본을 살펴보고 VS Code 글꼴 설정을 복사하세요.</description>
@@ -3042,7 +3126,7 @@
     <item>
       <title>Nordwand Mono 코딩 글꼴 견본 및 다운로드</title>
       <link>https://codefont.dev/ko/fonts/nordwand-mono</link>
-      <description>Nordwand Mono — 간결한 합자를 선택해 사용할 수 있는 촘촘한 개발자용 고정폭 글꼴. 견본을 살펴보고 VS Code 글꼴 설정을 복사하세요.</description>
+      <description>Nordwand Mono — 스위스 서체에서 영감을 받은 촘촘한 고정폭 글꼴. 아홉 가지 굵기와 별도로 설계한 이탤릭체가 있으며 -&gt;와 =&gt;를 각각 화살표 합자로 표시할 수 있다. 견본을 살펴보고 VS Code 글꼴 설정을 복사하세요.</description>
       <guid isPermaLink="true">https://codefont.dev/ko/fonts/nordwand-mono</guid>
     </item>
     <item>
@@ -3062,6 +3146,12 @@
       <link>https://codefont.dev/ko/fonts/opendyslexic-mono</link>
       <description>OpenDyslexic Mono — 난독증이 있는 독자를 위해 설계한 글꼴. 견본을 살펴보고 VS Code 글꼴 설정을 복사하세요.</description>
       <guid isPermaLink="true">https://codefont.dev/ko/fonts/opendyslexic-mono</guid>
+    </item>
+    <item>
+      <title>OpenMono 코딩 글꼴 견본 및 다운로드</title>
+      <link>https://codefont.dev/ko/fonts/openmono</link>
+      <description>OpenMono — Anomaly가 OpenCode용으로 다듬은 Iosevka 글꼴. 굵기 9종, 폭 5종, 코드 합자 55종을 제공한다. Nerd 버전은 터미널 아이콘을 추가하고 Kinky 버전은 글자 모양 11개를 바꿨다. 견본을 살펴보고 VS Code 글꼴 설정을 복사하세요.</description>
+      <guid isPermaLink="true">https://codefont.dev/ko/fonts/openmono</guid>
     </item>
     <item>
       <title>Operator Mono 코딩 글꼴 견본 및 다운로드</title>
@@ -3286,9 +3376,9 @@
       <guid isPermaLink="true">https://codefont.dev/pt/about</guid>
     </item>
     <item>
-      <title>Fontes para programação — 95 fontes gratuitas e pagas</title>
+      <title>Fontes para programação — 98 fontes gratuitas e pagas</title>
       <link>https://codefont.dev/pt/best-coding-fonts</link>
-      <description>Explore 95 fontes para VS Code, incluindo 80 gratuitas ou do sistema e 15 pagas. Há 25 com ligaduras de programação. Filtre as opções e consulte os guias de instalação.</description>
+      <description>Explore 98 fontes para VS Code, incluindo 83 gratuitas ou do sistema e 15 pagas. Há 26 com ligaduras de programação. Filtre as opções e consulte os guias de instalação.</description>
       <guid isPermaLink="true">https://codefont.dev/pt/best-coding-fonts</guid>
     </item>
     <item>
@@ -3298,9 +3388,9 @@
       <guid isPermaLink="true">https://codefont.dev/pt/contact</guid>
     </item>
     <item>
-      <title>Galeria de fontes de programação — 95 famílias monoespaçadas</title>
+      <title>Galeria de fontes de programação — 98 famílias monoespaçadas</title>
       <link>https://codefont.dev/pt/fonts</link>
-      <description>Explore 95 fontes de programação apresentadas com seu desenho original. Escreva nos exemplos, consulte o suporte para ligaduras e copie as configurações para o VS Code.</description>
+      <description>Explore 98 fontes de programação apresentadas com seu desenho original. Escreva nos exemplos, consulte o suporte para ligaduras e copie as configurações para o VS Code.</description>
       <guid isPermaLink="true">https://codefont.dev/pt/fonts</guid>
     </item>
     <item>
@@ -3532,6 +3622,12 @@
       <guid isPermaLink="true">https://codefont.dev/pt/fonts/hasklig</guid>
     </item>
     <item>
+      <title>Helix Mono — amostra e download</title>
+      <link>https://codefont.dev/pt/fonts/helix-mono</link>
+      <description>Helix Mono — A HelixDB redesenhou o r de JetBrains Mono NL com ponta reta e afastou a cauda do Q do espaço interno. Os seis pesos têm itálico.</description>
+      <guid isPermaLink="true">https://codefont.dev/pt/fonts/helix-mono</guid>
+    </item>
+    <item>
       <title>iA Writer Mono — amostra e download</title>
       <link>https://codefont.dev/pt/fonts/ia-writer-mono</link>
       <description>iA Writer Mono — Fonte monoespaçada otimizada para a escrita. Teste a fonte e copie as configurações para o VS Code.</description>
@@ -3628,6 +3724,12 @@
       <guid isPermaLink="true">https://codefont.dev/pt/fonts/lucida-console</guid>
     </item>
     <item>
+      <title>Luciole Mono — amostra e download</title>
+      <link>https://codefont.dev/pt/fonts/luciole-mono</link>
+      <description>Luciole Mono — Versão monoespaçada da Luciole para leitores com baixa visão. Os quatro estilos têm zero cortado e serifas em i, j e l para facilitar a leitura.</description>
+      <guid isPermaLink="true">https://codefont.dev/pt/fonts/luciole-mono</guid>
+    </item>
+    <item>
       <title>Maple Mono — amostra e download</title>
       <link>https://codefont.dev/pt/fonts/maple-mono</link>
       <description>Maple Mono — Fonte monoespaçada com ligaduras. A versão NF inclui ícones de terminal e a CN inclui caracteres chineses.</description>
@@ -3702,7 +3804,7 @@
     <item>
       <title>Nordwand Mono — amostra e download</title>
       <link>https://codefont.dev/pt/fonts/nordwand-mono</link>
-      <description>Nordwand Mono — Fonte monoespaçada compacta para programação, com ligaduras discretas e opcionais. Teste a fonte e copie as configurações para o VS Code.</description>
+      <description>Nordwand Mono — Fonte compacta de inspiração suíça, com nove pesos, itálicos de desenho próprio e duas ligaduras que transformam -&gt; e =&gt; em setas.</description>
       <guid isPermaLink="true">https://codefont.dev/pt/fonts/nordwand-mono</guid>
     </item>
     <item>
@@ -3722,6 +3824,12 @@
       <link>https://codefont.dev/pt/fonts/opendyslexic-mono</link>
       <description>OpenDyslexic Mono — Fonte desenvolvida para pessoas com dislexia. Teste a fonte e copie as configurações para o VS Code.</description>
       <guid isPermaLink="true">https://codefont.dev/pt/fonts/opendyslexic-mono</guid>
+    </item>
+    <item>
+      <title>OpenMono — amostra e download</title>
+      <link>https://codefont.dev/pt/fonts/openmono</link>
+      <description>OpenMono — Iosevka adaptada pela Anomaly para o OpenCode, com 9 pesos, 5 larguras e 55 ligaduras. Nerd inclui ícones de terminal e Kinky muda 11 formas.</description>
+      <guid isPermaLink="true">https://codefont.dev/pt/fonts/openmono</guid>
     </item>
     <item>
       <title>Operator Mono — amostra e download</title>
@@ -3946,9 +4054,9 @@
       <guid isPermaLink="true">https://codefont.dev/zh-cn/about</guid>
     </item>
     <item>
-      <title>编程字体推荐 · 95 款免费和付费等宽字体</title>
+      <title>编程字体推荐 · 98 款免费和付费等宽字体</title>
       <link>https://codefont.dev/zh-cn/best-coding-fonts</link>
-      <description>浏览适用于 VS Code 的 95 款编程字体，其中 80 款免费或系统自带，15 款付费，25 款支持连字。可按条件筛选并查看安装指南。</description>
+      <description>浏览适用于 VS Code 的 98 款编程字体，其中 83 款免费或系统自带，15 款付费，26 款支持连字。可按条件筛选并查看安装指南。</description>
       <guid isPermaLink="true">https://codefont.dev/zh-cn/best-coding-fonts</guid>
     </item>
     <item>
@@ -3958,9 +4066,9 @@
       <guid isPermaLink="true">https://codefont.dev/zh-cn/contact</guid>
     </item>
     <item>
-      <title>编程字体预览 · 查看 95 款等宽字体的真实字形</title>
+      <title>编程字体预览 · 查看 98 款等宽字体的真实字形</title>
       <link>https://codefont.dev/zh-cn/fonts</link>
-      <description>浏览 95 款等宽编程字体。每款字体都有独立的样张，可输入自己的文字、查看连字支持情况，并复制 VS Code 设置。</description>
+      <description>浏览 98 款等宽编程字体。每款字体都有独立的样张，可输入自己的文字、查看连字支持情况，并复制 VS Code 设置。</description>
       <guid isPermaLink="true">https://codefont.dev/zh-cn/fonts</guid>
     </item>
     <item>
@@ -4192,6 +4300,12 @@
       <guid isPermaLink="true">https://codefont.dev/zh-cn/fonts/hasklig</guid>
     </item>
     <item>
+      <title>Helix Mono 编程字体预览与下载</title>
+      <link>https://codefont.dev/zh-cn/fonts/helix-mono</link>
+      <description>Helix Mono — HelixDB 基于 JetBrains Mono NL 重新绘制了部分字形：小写 r 的末端平齐，大写 Q 的尾笔避开了内圈。6 个字重均配有斜体。 在线预览字形并复制 VS Code 字体设置。</description>
+      <guid isPermaLink="true">https://codefont.dev/zh-cn/fonts/helix-mono</guid>
+    </item>
+    <item>
       <title>iA Writer Mono 编程字体预览与下载</title>
       <link>https://codefont.dev/zh-cn/fonts/ia-writer-mono</link>
       <description>iA Writer Mono — 专为写作优化的等宽字体 在线预览字形并复制 VS Code 字体设置。</description>
@@ -4288,6 +4402,12 @@
       <guid isPermaLink="true">https://codefont.dev/zh-cn/fonts/lucida-console</guid>
     </item>
     <item>
+      <title>Luciole Mono 编程字体预览与下载</title>
+      <link>https://codefont.dev/zh-cn/fonts/luciole-mono</link>
+      <description>Luciole Mono — 基于低视力读者字体 Luciole 独立改编的等宽字体。数字 0 带斜线，小写 i、j、l 带衬线，便于在代码中辨认。提供常规、粗体、斜体和粗斜体。 在线预览字形并复制 VS Code 字体设置。</description>
+      <guid isPermaLink="true">https://codefont.dev/zh-cn/fonts/luciole-mono</guid>
+    </item>
+    <item>
       <title>Maple Mono 编程字体预览与下载</title>
       <link>https://codefont.dev/zh-cn/fonts/maple-mono</link>
       <description>Maple Mono — 这款圆角等宽字体带有编程连字。NF 版加入终端图标，CN 版加入中文字形。 在线预览字形并复制 VS Code 字体设置。</description>
@@ -4362,7 +4482,7 @@
     <item>
       <title>Nordwand Mono 编程字体预览与下载</title>
       <link>https://codefont.dev/zh-cn/fonts/nordwand-mono</link>
-      <description>Nordwand Mono — 面向开发者的紧凑等宽字体，支持可选极简连字。 在线预览字形并复制 VS Code 字体设置。</description>
+      <description>Nordwand Mono — 字形紧凑，借鉴瑞士字体设计，提供 9 个字重和独立设计的斜体。启用连字后，-&gt; 和 =&gt; 各自连成一个箭头。 在线预览字形并复制 VS Code 字体设置。</description>
       <guid isPermaLink="true">https://codefont.dev/zh-cn/fonts/nordwand-mono</guid>
     </item>
     <item>
@@ -4382,6 +4502,12 @@
       <link>https://codefont.dev/zh-cn/fonts/opendyslexic-mono</link>
       <description>OpenDyslexic Mono — 专为阅读障碍者设计的字体 在线预览字形并复制 VS Code 字体设置。</description>
       <guid isPermaLink="true">https://codefont.dev/zh-cn/fonts/opendyslexic-mono</guid>
+    </item>
+    <item>
+      <title>OpenMono 编程字体预览与下载</title>
+      <link>https://codefont.dev/zh-cn/fonts/openmono</link>
+      <description>OpenMono — Anomaly 为 OpenCode 定制的 Iosevka 字体，有 9 个字重、5 种宽度和 55 种编程连字。Nerd 版增加终端图标，Kinky 版改用 11 种不同的字形。 在线预览字形并复制 VS Code 字体设置。</description>
+      <guid isPermaLink="true">https://codefont.dev/zh-cn/fonts/openmono</guid>
     </item>
     <item>
       <title>Operator Mono 编程字体预览与下载</title>
@@ -4600,9 +4726,9 @@
       <guid isPermaLink="true">https://codefont.dev/zh-tw/about</guid>
     </item>
     <item>
-      <title>程式碼字型推薦 · 95 款免費和付費等寬字型</title>
+      <title>程式碼字型推薦 · 98 款免費和付費等寬字型</title>
       <link>https://codefont.dev/zh-tw/best-coding-fonts</link>
-      <description>瀏覽適用於 VS Code 的 95 款程式碼字型，其中 80 款免費或系統內建，15 款付費，25 款支援連字。可按條件篩選並查看安裝指南。</description>
+      <description>瀏覽適用於 VS Code 的 98 款程式碼字型，其中 83 款免費或系統內建，15 款付費，26 款支援連字。可按條件篩選並查看安裝指南。</description>
       <guid isPermaLink="true">https://codefont.dev/zh-tw/best-coding-fonts</guid>
     </item>
     <item>
@@ -4612,9 +4738,9 @@
       <guid isPermaLink="true">https://codefont.dev/zh-tw/contact</guid>
     </item>
     <item>
-      <title>程式碼字型預覽 · 查看 95 款等寬字型的真實字形</title>
+      <title>程式碼字型預覽 · 查看 98 款等寬字型的真實字形</title>
       <link>https://codefont.dev/zh-tw/fonts</link>
-      <description>瀏覽 95 款等寬程式碼字型。每款字型都有獨立的樣張，可輸入自己的文字、查看連字支援情況，並複製 VS Code 設定。</description>
+      <description>瀏覽 98 款等寬程式碼字型。每款字型都有獨立的樣張，可輸入自己的文字、查看連字支援情況，並複製 VS Code 設定。</description>
       <guid isPermaLink="true">https://codefont.dev/zh-tw/fonts</guid>
     </item>
     <item>
@@ -4846,6 +4972,12 @@
       <guid isPermaLink="true">https://codefont.dev/zh-tw/fonts/hasklig</guid>
     </item>
     <item>
+      <title>Helix Mono 程式碼字型預覽與下載</title>
+      <link>https://codefont.dev/zh-tw/fonts/helix-mono</link>
+      <description>Helix Mono — HelixDB 以 JetBrains Mono NL 為基礎重繪部分字形，小寫 r 的末端平齊，大寫 Q 的尾筆避開內圈。6 種字重皆有對應的斜體。 線上預覽字形並複製 VS Code 字型設定。</description>
+      <guid isPermaLink="true">https://codefont.dev/zh-tw/fonts/helix-mono</guid>
+    </item>
+    <item>
       <title>iA Writer Mono 程式碼字型預覽與下載</title>
       <link>https://codefont.dev/zh-tw/fonts/ia-writer-mono</link>
       <description>iA Writer Mono — 專為寫作最佳化的等寬字型 線上預覽字形並複製 VS Code 字型設定。</description>
@@ -4942,6 +5074,12 @@
       <guid isPermaLink="true">https://codefont.dev/zh-tw/fonts/lucida-console</guid>
     </item>
     <item>
+      <title>Luciole Mono 程式碼字型預覽與下載</title>
+      <link>https://codefont.dev/zh-tw/fonts/luciole-mono</link>
+      <description>Luciole Mono — 以低視力讀者專用字型 Luciole 為基礎，獨立改編為等寬字型。數字 0 帶斜線，小寫 i、j、l 帶襯線，方便在程式碼中辨讀。提供一般、粗體、斜體與粗斜體。 線上預覽字形並複製 VS Code 字型設定。</description>
+      <guid isPermaLink="true">https://codefont.dev/zh-tw/fonts/luciole-mono</guid>
+    </item>
+    <item>
       <title>Maple Mono 程式碼字型預覽與下載</title>
       <link>https://codefont.dev/zh-tw/fonts/maple-mono</link>
       <description>Maple Mono — 這款圓角等寬字型支援程式設計連字。NF 版加入終端機圖示，CN 版加入中文字形。 線上預覽字形並複製 VS Code 字型設定。</description>
@@ -5016,7 +5154,7 @@
     <item>
       <title>Nordwand Mono 程式碼字型預覽與下載</title>
       <link>https://codefont.dev/zh-tw/fonts/nordwand-mono</link>
-      <description>Nordwand Mono — 針對開發者的緊湊等寬字型，支援可選極簡連字。 線上預覽字形並複製 VS Code 字型設定。</description>
+      <description>Nordwand Mono — 字形緊湊，取材自瑞士字體設計，提供 9 種字重與獨立設計的斜體。開啟連字後，-&gt; 和 =&gt; 各自連成一個箭頭。 線上預覽字形並複製 VS Code 字型設定。</description>
       <guid isPermaLink="true">https://codefont.dev/zh-tw/fonts/nordwand-mono</guid>
     </item>
     <item>
@@ -5036,6 +5174,12 @@
       <link>https://codefont.dev/zh-tw/fonts/opendyslexic-mono</link>
       <description>OpenDyslexic Mono — 專為閱讀障礙者設計的字型 線上預覽字形並複製 VS Code 字型設定。</description>
       <guid isPermaLink="true">https://codefont.dev/zh-tw/fonts/opendyslexic-mono</guid>
+    </item>
+    <item>
+      <title>OpenMono 程式碼字型預覽與下載</title>
+      <link>https://codefont.dev/zh-tw/fonts/openmono</link>
+      <description>OpenMono — Anomaly 為 OpenCode 訂製的 Iosevka 字型，提供 9 種字重、5 種寬度與 55 種程式碼連字。Nerd 版加入終端機圖示，Kinky 版調整了 11 個字形。 線上預覽字形並複製 VS Code 字型設定。</description>
+      <guid isPermaLink="true">https://codefont.dev/zh-tw/fonts/openmono</guid>
     </item>
     <item>
       <title>Operator Mono 程式碼字型預覽與下載</title>
