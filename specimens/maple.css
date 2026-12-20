@@ -1,0 +1,16 @@
+/* Only the English comparison requests these faces. Licences are alongside the files. */
+@font-face {
+  font-family: 'Maple Mono';
+  src: url('./maple-mono.woff2') format('woff2');
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Fira Code';
+  src: url('./fira-code.woff2') format('woff2');
+  font-display: swap;
+}
+@font-face {
+  font-family: 'JetBrains Mono';
+  src: url('./jetbrains-mono.woff2') format('woff2');
+  font-display: swap;
+}

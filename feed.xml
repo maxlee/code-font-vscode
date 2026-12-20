@@ -7,7 +7,7 @@
     <description>Find and apply monospace coding fonts in VS Code. CodeFont verifies installed fonts, saves favorites, and manages editor and terminal font settings locally.</description>
     <language>en</language>
     <atom:link href="https://codefont.dev/feed.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Sat, 05 Dec 2026 03:57:36 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 07:54:38 GMT</lastBuildDate>
 
     <item>
       <title>VS Code Font Manager — Find &amp; Apply Coding Fonts</title>
@@ -22,9 +22,9 @@
       <guid isPermaLink="true">https://codefont.dev/about</guid>
     </item>
     <item>
-      <title>Best Coding Fonts — 98 Free &amp; Paid Programming Fonts</title>
+      <title>Best Coding Fonts for VS Code — Price &amp; Ligature Filters</title>
       <link>https://codefont.dev/best-coding-fonts</link>
-      <description>Browse 98 coding fonts for VS Code: 83 free and system families, 15 paid, 26 with programming ligatures, plus filterable cards and setup links.</description>
+      <description>Find a coding font for VS Code among 84 free or system fonts and 15 paid options. Filter by ligatures, check our picks and follow the installation steps.</description>
       <guid isPermaLink="true">https://codefont.dev/best-coding-fonts</guid>
     </item>
     <item>
@@ -46,9 +46,9 @@
       <guid isPermaLink="true">https://codefont.dev/de/about</guid>
     </item>
     <item>
-      <title>Die besten Programmierschriften — 98 kostenlose und kostenpflichtige Schriften</title>
+      <title>Die besten Programmierschriften — 99 kostenlose und kostenpflichtige Schriften</title>
       <link>https://codefont.dev/de/best-coding-fonts</link>
-      <description>Entdecke 98 Schriften für VS Code. 83 sind kostenlos oder mitgeliefert, 15 kostenpflichtig und 26 bieten Programmierligaturen. Mit Filtern und Anleitungen.</description>
+      <description>Entdecke 99 Schriften für VS Code. 84 sind kostenlos oder mitgeliefert, 15 kostenpflichtig und 27 bieten Programmierligaturen. Mit Filtern und Anleitungen.</description>
       <guid isPermaLink="true">https://codefont.dev/de/best-coding-fonts</guid>
     </item>
     <item>
@@ -58,9 +58,9 @@
       <guid isPermaLink="true">https://codefont.dev/de/contact</guid>
     </item>
     <item>
-      <title>Schriftgalerie — 98 Monospace-Schriften für Code in ihrer eigenen Schrift</title>
+      <title>Schriftgalerie — 99 Monospace-Schriften für Code in ihrer eigenen Schrift</title>
       <link>https://codefont.dev/de/fonts</link>
-      <description>Entdecke 98 Monospace-Schriften in ihrem eigenen Schriftbild. Gib eigenen Text ein, prüfe die Ligaturunterstützung und kopiere die Einstellungen für VS Code.</description>
+      <description>Entdecke 99 Monospace-Schriften in ihrem eigenen Schriftbild. Gib eigenen Text ein, prüfe die Ligaturunterstützung und kopiere die Einstellungen für VS Code.</description>
       <guid isPermaLink="true">https://codefont.dev/de/fonts</guid>
     </item>
     <item>
@@ -520,6 +520,12 @@
       <guid isPermaLink="true">https://codefont.dev/de/fonts/oxygen-mono</guid>
     </item>
     <item>
+      <title>Paper Mono – Schriftprobe und Download</title>
+      <link>https://codefont.dev/de/fonts/paper-mono</link>
+      <description>Paper Mono — Die variable Schrift von Paper hat acht Strichstärken (100–800) und Rahmenzeichen fürs Terminal. Mit ss01 werden Operatoren wie =&gt; zu Ligaturen.</description>
+      <guid isPermaLink="true">https://codefont.dev/de/fonts/paper-mono</guid>
+    </item>
+    <item>
       <title>Pragmata Pro – Schriftprobe und Download</title>
       <link>https://codefont.dev/de/fonts/pragmata-pro</link>
       <description>Pragmata Pro — Professionelle Programmierschrift mit umfangreicher Unicode-Abdeckung. Probiere die Schrift aus und kopiere die Einstellungen für VS Code.</description>
@@ -706,15 +712,15 @@
       <guid isPermaLink="true">https://codefont.dev/de/terms</guid>
     </item>
     <item>
-      <title>Coding Font Gallery — 98 Monospace Fonts in Their Own Type</title>
+      <title>Coding Font Gallery — Preview 99 Monospace Fonts</title>
       <link>https://codefont.dev/fonts</link>
-      <description>Browse 98 monospace coding fonts shown in their own type. Each specimen page has a type-your-own sample, ligature support details and a VS Code setup snippet.</description>
+      <description>Compare code samples from 99 monospace fonts. Filter for ligatures, open a font to type your own text and copy its VS Code settings.</description>
       <guid isPermaLink="true">https://codefont.dev/fonts</guid>
     </item>
     <item>
-      <title>0xProto Font — Specimen, Ligatures &amp; Download</title>
+      <title>0xProto Font Preview — Readability &amp; Ligatures</title>
       <link>https://codefont.dev/fonts/0xproto</link>
-      <description>0xProto: A high-legibility programming font whose ligatures preserve the original symbol shapes. See a live specimen and copy the VS Code font setting.</description>
+      <description>Compare 0 and O, then test the shape-preserving ligatures in 0xProto. Get the font from 0xType and copy the quoted family name for VS Code.</description>
       <guid isPermaLink="true">https://codefont.dev/fonts/0xproto</guid>
     </item>
     <item>
@@ -760,9 +766,9 @@
       <guid isPermaLink="true">https://codefont.dev/fonts/cartograph-cf</guid>
     </item>
     <item>
-      <title>Cascadia Code Font — Specimen, Ligatures &amp; Download</title>
+      <title>Cascadia Code vs Mono — Preview &amp; VS Code Setup</title>
       <link>https://codefont.dev/fonts/cascadia-code</link>
-      <description>Cascadia Code: A Microsoft coding font with programming ligatures. See a live specimen and copy the VS Code font setting.</description>
+      <description>Try Cascadia Code with ligatures on and off, compare it with Cascadia Mono and find Microsoft’s downloads. Copy the editor settings for VS Code.</description>
       <guid isPermaLink="true">https://codefont.dev/fonts/cascadia-code</guid>
     </item>
     <item>
@@ -808,9 +814,9 @@
       <guid isPermaLink="true">https://codefont.dev/fonts/comic-shanns</guid>
     </item>
     <item>
-      <title>Commit Mono Font — Specimen, Ligatures &amp; Download</title>
+      <title>Commit Mono Font Preview &amp; VS Code Configuration</title>
       <link>https://codefont.dev/fonts/commit-mono</link>
-      <description>Commit Mono: A font optimized for Git commits. Commit Mono is a free monospace coding font with programming ligatures available from GitHub.</description>
+      <description>Try Commit Mono on a short diff or paste your own code. Check punctuation and spacing, find the project files and copy a VS Code configuration.</description>
       <guid isPermaLink="true">https://codefont.dev/fonts/commit-mono</guid>
     </item>
     <item>
@@ -892,9 +898,9 @@
       <guid isPermaLink="true">https://codefont.dev/fonts/fantasque-sans-mono</guid>
     </item>
     <item>
-      <title>Fira Code Font — Specimen, Ligatures &amp; Download</title>
+      <title>Fira Code Ligatures — Live Preview &amp; VS Code Setup</title>
       <link>https://codefont.dev/fonts/fira-code</link>
-      <description>Fira Code: An open-source monospace family with ligatures for sequences such as arrows and comparisons. See a live specimen and copy the VS Code font setting.</description>
+      <description>Preview Fira Code in your browser. Toggle ligatures for arrows and comparisons, paste your own code and copy the matching VS Code settings.</description>
       <guid isPermaLink="true">https://codefont.dev/fonts/fira-code</guid>
     </item>
     <item>
@@ -910,9 +916,9 @@
       <guid isPermaLink="true">https://codefont.dev/fonts/firaflott</guid>
     </item>
     <item>
-      <title>Geist Mono Font — Specimen &amp; Download</title>
+      <title>Geist Mono Preview &amp; VS Code Font Settings</title>
       <link>https://codefont.dev/fonts/geist-mono</link>
-      <description>Geist Mono: From Vercel, with a modern, minimalist design. See a live specimen and copy the VS Code font setting.</description>
+      <description>Test Vercel’s Geist Mono with numbers and code, find the font files and copy the VS Code setting that selects the monospace family.</description>
       <guid isPermaLink="true">https://codefont.dev/fonts/geist-mono</guid>
     </item>
     <item>
@@ -922,9 +928,9 @@
       <guid isPermaLink="true">https://codefont.dev/fonts/gintronic</guid>
     </item>
     <item>
-      <title>Google Sans Code Font — Specimen &amp; Download</title>
+      <title>Google Sans Code — Live Preview &amp; VS Code Setup</title>
       <link>https://codefont.dev/fonts/google-sans-code</link>
-      <description>Google Sans Code: Google&apos;s modern monospace font designed for coding, combining geometric precision with readability. Free monospace coding font.</description>
+      <description>Preview Google Sans Code in your browser with your own text. Check how numbers align, get the font from Google Fonts and copy the VS Code setting.</description>
       <guid isPermaLink="true">https://codefont.dev/fonts/google-sans-code</guid>
     </item>
     <item>
@@ -1048,9 +1054,9 @@
       <guid isPermaLink="true">https://codefont.dev/fonts/luciole-mono</guid>
     </item>
     <item>
-      <title>Maple Mono Font — Specimen, Ligatures &amp; Download</title>
+      <title>Maple Mono Preview, Ligatures &amp; VS Code Setup</title>
       <link>https://codefont.dev/fonts/maple-mono</link>
-      <description>Maple Mono: Rounded monospace with programming ligatures. The NF build adds terminal icons and the CN build adds Chinese glyphs.</description>
+      <description>Compare Maple Mono with Fira Code and JetBrains Mono on the same line of code. Try ligatures, choose an NF or CN build and copy the VS Code settings.</description>
       <guid isPermaLink="true">https://codefont.dev/fonts/maple-mono</guid>
     </item>
     <item>
@@ -1072,9 +1078,9 @@
       <guid isPermaLink="true">https://codefont.dev/fonts/meslo-lg</guid>
     </item>
     <item>
-      <title>Monaco Font — Specimen &amp; Setup</title>
+      <title>Monaco Font on Mac — Code Preview &amp; VS Code Settings</title>
       <link>https://codefont.dev/fonts/monaco</link>
-      <description>Monaco: Apple&apos;s classic system monospace, popular in terminals and editors. See a live specimen and copy the VS Code font setting.</description>
+      <description>Check whether your Mac has Monaco, try a code sample with mixed letters and digits, and copy the font setting for VS Code or its terminal.</description>
       <guid isPermaLink="true">https://codefont.dev/fonts/monaco</guid>
     </item>
     <item>
@@ -1144,9 +1150,9 @@
       <guid isPermaLink="true">https://codefont.dev/fonts/opendyslexic-mono</guid>
     </item>
     <item>
-      <title>OpenMono Font — Specimen, Ligatures &amp; Download</title>
+      <title>OpenMono Preview — Code Ligatures &amp; Terminal Setup</title>
       <link>https://codefont.dev/fonts/openmono</link>
-      <description>OpenMono: Anomaly’s Iosevka build for OpenCode has 9 weights, 5 widths and 55 code ligatures. Nerd adds terminal icons and Kinky changes 11 letterforms.</description>
+      <description>Test OpenMono on a code sample, see when to choose the Nerd variant for terminal icons and copy an editor or terminal setting for VS Code.</description>
       <guid isPermaLink="true">https://codefont.dev/fonts/openmono</guid>
     </item>
     <item>
@@ -1168,9 +1174,15 @@
       <guid isPermaLink="true">https://codefont.dev/fonts/oxygen-mono</guid>
     </item>
     <item>
-      <title>Pragmata Pro Font — Specimen, Ligatures &amp; Download</title>
+      <title>Paper Mono Font — Specimen, Ligatures &amp; Download</title>
+      <link>https://codefont.dev/fonts/paper-mono</link>
+      <description>Paper Mono: Paper’s variable monospace spans eight weights (100–800) and includes box-drawing glyphs for terminals. Enable ss01 to join operators like =&gt;.</description>
+      <guid isPermaLink="true">https://codefont.dev/fonts/paper-mono</guid>
+    </item>
+    <item>
+      <title>Pragmata Pro Preview, Ligatures &amp; VS Code Settings</title>
       <link>https://codefont.dev/fonts/pragmata-pro</link>
-      <description>Pragmata Pro: A professional-grade programming font with extensive Unicode support. See a live specimen and copy the VS Code font setting.</description>
+      <description>Test Pragmata Pro with code on your own device, check which edition supports ligatures and copy a VS Code example. See pricing at Fabrizio Schiavi’s shop.</description>
       <guid isPermaLink="true">https://codefont.dev/fonts/pragmata-pro</guid>
     </item>
     <item>
@@ -1270,9 +1282,9 @@
       <guid isPermaLink="true">https://codefont.dev/fonts/suse-mono</guid>
     </item>
     <item>
-      <title>Terminus Font — Specimen &amp; Download</title>
+      <title>Terminus Font Preview &amp; Terminal Setup</title>
       <link>https://codefont.dev/fonts/terminus</link>
-      <description>Terminus: A classic terminal font. Terminus is a free monospace coding font available from Official Website and Font Squirrel.</description>
+      <description>See how the Terminus bitmap font handles zeros, brackets and aligned columns. Find the project downloads and copy a VS Code terminal setting.</description>
       <guid isPermaLink="true">https://codefont.dev/fonts/terminus</guid>
     </item>
     <item>
@@ -1312,9 +1324,9 @@
       <guid isPermaLink="true">https://codefont.dev/fr/about</guid>
     </item>
     <item>
-      <title>Les meilleures polices de programmation — 98 familles gratuites et payantes</title>
+      <title>Les meilleures polices de programmation — 99 familles gratuites et payantes</title>
       <link>https://codefont.dev/fr/best-coding-fonts</link>
-      <description>Comparez 98 polices pour VS Code. 83 sont gratuites ou fournies avec le système, 15 sont payantes et 26 offrent des ligatures. Filtres et guides d’installation inclus.</description>
+      <description>Comparez 99 polices pour VS Code. 84 sont gratuites ou fournies avec le système, 15 sont payantes et 27 offrent des ligatures. Filtres et guides d’installation inclus.</description>
       <guid isPermaLink="true">https://codefont.dev/fr/best-coding-fonts</guid>
     </item>
     <item>
@@ -1324,9 +1336,9 @@
       <guid isPermaLink="true">https://codefont.dev/fr/contact</guid>
     </item>
     <item>
-      <title>Galerie de polices de programmation — 98 familles à chasse fixe</title>
+      <title>Galerie de polices de programmation — 99 familles à chasse fixe</title>
       <link>https://codefont.dev/fr/fonts</link>
-      <description>Comparez 98 polices dans leur propre dessin. Chaque spécimen vous permet de saisir du texte, de vérifier les ligatures et de copier la configuration pour VS Code.</description>
+      <description>Comparez 99 polices dans leur propre dessin. Chaque spécimen vous permet de saisir du texte, de vérifier les ligatures et de copier la configuration pour VS Code.</description>
       <guid isPermaLink="true">https://codefont.dev/fr/fonts</guid>
     </item>
     <item>
@@ -1786,6 +1798,12 @@
       <guid isPermaLink="true">https://codefont.dev/fr/fonts/oxygen-mono</guid>
     </item>
     <item>
+      <title>Paper Mono – spécimen et téléchargement</title>
+      <link>https://codefont.dev/fr/fonts/paper-mono</link>
+      <description>Paper Mono — La police variable de Paper offre huit graisses (100 à 800) et des caractères pour tracer des cadres. Activez ss01 pour les ligatures comme =&gt;.</description>
+      <guid isPermaLink="true">https://codefont.dev/fr/fonts/paper-mono</guid>
+    </item>
+    <item>
       <title>Pragmata Pro – spécimen et téléchargement</title>
       <link>https://codefont.dev/fr/fonts/pragmata-pro</link>
       <description>Pragmata Pro — Une police de programmation professionnelle couvrant de nombreux caractères Unicode. Testez la police et copiez les réglages pour VS Code.</description>
@@ -1978,9 +1996,9 @@
       <guid isPermaLink="true">https://codefont.dev/guides/cascadia-code-vs-cascadia-mono</guid>
     </item>
     <item>
-      <title>A code font for Microsoft Word | CodeFont</title>
+      <title>How to set a code font in Microsoft Word | CodeFont</title>
       <link>https://codefont.dev/guides/code-font-in-word</link>
-      <description>Use Consolas or Courier New, if installed, for a code block in Word. Save the formatting as a paragraph style so later examples use the same font, spacing and indentation.</description>
+      <description>In Word for Windows, use Consolas or Courier New for code. Align the columns, remove extra paragraph spacing and save a reusable Code Block style.</description>
       <guid isPermaLink="true">https://codefont.dev/guides/code-font-in-word</guid>
     </item>
     <item>
@@ -2026,9 +2044,9 @@
       <guid isPermaLink="true">https://codefont.dev/ja/about</guid>
     </item>
     <item>
-      <title>おすすめのコーディング用フォント — 無料・有料の 98 書体</title>
+      <title>おすすめのコーディング用フォント — 無料・有料の 99 書体</title>
       <link>https://codefont.dev/ja/best-coding-fonts</link>
-      <description>VS Code で使える等幅フォント 98 種類を掲載。無料・システム標準が 83 種類、有料が 15 種類で、26 種類はプログラミング合字に対応。条件で絞り込み、設定方法も確認できます。</description>
+      <description>VS Code で使える等幅フォント 99 種類を掲載。無料・システム標準が 84 種類、有料が 15 種類で、27 種類はプログラミング合字に対応。条件で絞り込み、設定方法も確認できます。</description>
       <guid isPermaLink="true">https://codefont.dev/ja/best-coding-fonts</guid>
     </item>
     <item>
@@ -2038,9 +2056,9 @@
       <guid isPermaLink="true">https://codefont.dev/ja/contact</guid>
     </item>
     <item>
-      <title>コーディング用フォントギャラリー — 98 種類の等幅フォントを見比べる</title>
+      <title>コーディング用フォントギャラリー — 99 種類の等幅フォントを見比べる</title>
       <link>https://codefont.dev/ja/fonts</link>
-      <description>98 種類の等幅フォントを実際の書体で表示。各見本で文字を入力し、合字の対応状況を確認して VS Code 用の設定をコピーできます。</description>
+      <description>99 種類の等幅フォントを実際の書体で表示。各見本で文字を入力し、合字の対応状況を確認して VS Code 用の設定をコピーできます。</description>
       <guid isPermaLink="true">https://codefont.dev/ja/fonts</guid>
     </item>
     <item>
@@ -2500,6 +2518,12 @@
       <guid isPermaLink="true">https://codefont.dev/ja/fonts/oxygen-mono</guid>
     </item>
     <item>
+      <title>Paper Mono のフォント見本とダウンロード</title>
+      <link>https://codefont.dev/ja/fonts/paper-mono</link>
+      <description>Paper Mono — Paper が設計した等幅書体。8 種類の固定ウェイトと、100〜800 の範囲で太さを調整できる可変版があります。罫線文字で端末に表を描けます。ss01 を有効にすると =&gt; などの演算子が合字になります。 文字見本を試し、VS Code のフォント設定をコピーできます。</description>
+      <guid isPermaLink="true">https://codefont.dev/ja/fonts/paper-mono</guid>
+    </item>
+    <item>
       <title>Pragmata Pro のフォント見本とダウンロード</title>
       <link>https://codefont.dev/ja/fonts/pragmata-pro</link>
       <description>Pragmata Pro — 幅広い Unicode 文字に対応するプロ向けプログラミングフォント。 文字見本を試し、VS Code のフォント設定をコピーできます。</description>
@@ -2698,9 +2722,9 @@
       <guid isPermaLink="true">https://codefont.dev/ko/about</guid>
     </item>
     <item>
-      <title>추천 코딩 글꼴 — 무료 및 유료 글꼴 98종</title>
+      <title>추천 코딩 글꼴 — 무료 및 유료 글꼴 99종</title>
       <link>https://codefont.dev/ko/best-coding-fonts</link>
-      <description>VS Code용 코딩 글꼴 98종을 살펴보세요. 무료 또는 시스템 제공 글꼴 83종, 유료 글꼴 15종이며, 26종이 합자를 지원합니다. 필터와 설치 가이드도 제공합니다.</description>
+      <description>VS Code용 코딩 글꼴 99종을 살펴보세요. 무료 또는 시스템 제공 글꼴 84종, 유료 글꼴 15종이며, 27종이 합자를 지원합니다. 필터와 설치 가이드도 제공합니다.</description>
       <guid isPermaLink="true">https://codefont.dev/ko/best-coding-fonts</guid>
     </item>
     <item>
@@ -2710,9 +2734,9 @@
       <guid isPermaLink="true">https://codefont.dev/ko/contact</guid>
     </item>
     <item>
-      <title>코딩 글꼴 갤러리 — 고정폭 글꼴 98종의 실제 모양 비교</title>
+      <title>코딩 글꼴 갤러리 — 고정폭 글꼴 99종의 실제 모양 비교</title>
       <link>https://codefont.dev/ko/fonts</link>
-      <description>고정폭 코딩 글꼴 98종의 실제 모양을 비교하세요. 각 글꼴 페이지에서 직접 글자를 입력하고 합자 지원 여부를 확인하거나 VS Code 설정을 복사할 수 있습니다.</description>
+      <description>고정폭 코딩 글꼴 99종의 실제 모양을 비교하세요. 각 글꼴 페이지에서 직접 글자를 입력하고 합자 지원 여부를 확인하거나 VS Code 설정을 복사할 수 있습니다.</description>
       <guid isPermaLink="true">https://codefont.dev/ko/fonts</guid>
     </item>
     <item>
@@ -3172,6 +3196,12 @@
       <guid isPermaLink="true">https://codefont.dev/ko/fonts/oxygen-mono</guid>
     </item>
     <item>
+      <title>Paper Mono 코딩 글꼴 견본 및 다운로드</title>
+      <link>https://codefont.dev/ko/fonts/paper-mono</link>
+      <description>Paper Mono — Paper가 만든 고정폭 글꼴로, 8가지 고정 굵기와 100~800 사이에서 굵기를 조절할 수 있는 가변 글꼴을 제공합니다. 상자 그리기 문자로 터미널에 표를 그릴 수 있습니다. ss01을 켜면 =&gt; 같은 연산자가 합자로 표시됩니다.</description>
+      <guid isPermaLink="true">https://codefont.dev/ko/fonts/paper-mono</guid>
+    </item>
+    <item>
       <title>Pragmata Pro 코딩 글꼴 견본 및 다운로드</title>
       <link>https://codefont.dev/ko/fonts/pragmata-pro</link>
       <description>Pragmata Pro — 다양한 유니코드 문자를 지원하는 전문가용 코딩 글꼴. 견본을 살펴보고 VS Code 글꼴 설정을 복사하세요.</description>
@@ -3376,9 +3406,9 @@
       <guid isPermaLink="true">https://codefont.dev/pt/about</guid>
     </item>
     <item>
-      <title>Fontes para programação — 98 fontes gratuitas e pagas</title>
+      <title>Fontes para programação — 99 fontes gratuitas e pagas</title>
       <link>https://codefont.dev/pt/best-coding-fonts</link>
-      <description>Explore 98 fontes para VS Code, incluindo 83 gratuitas ou do sistema e 15 pagas. Há 26 com ligaduras de programação. Filtre as opções e consulte os guias de instalação.</description>
+      <description>Explore 99 fontes para VS Code, incluindo 84 gratuitas ou do sistema e 15 pagas. Há 27 com ligaduras de programação. Filtre as opções e consulte os guias de instalação.</description>
       <guid isPermaLink="true">https://codefont.dev/pt/best-coding-fonts</guid>
     </item>
     <item>
@@ -3388,9 +3418,9 @@
       <guid isPermaLink="true">https://codefont.dev/pt/contact</guid>
     </item>
     <item>
-      <title>Galeria de fontes de programação — 98 famílias monoespaçadas</title>
+      <title>Galeria de fontes de programação — 99 famílias monoespaçadas</title>
       <link>https://codefont.dev/pt/fonts</link>
-      <description>Explore 98 fontes de programação apresentadas com seu desenho original. Escreva nos exemplos, consulte o suporte para ligaduras e copie as configurações para o VS Code.</description>
+      <description>Explore 99 fontes de programação apresentadas com seu desenho original. Escreva nos exemplos, consulte o suporte para ligaduras e copie as configurações para o VS Code.</description>
       <guid isPermaLink="true">https://codefont.dev/pt/fonts</guid>
     </item>
     <item>
@@ -3850,6 +3880,12 @@
       <guid isPermaLink="true">https://codefont.dev/pt/fonts/oxygen-mono</guid>
     </item>
     <item>
+      <title>Paper Mono — amostra e download</title>
+      <link>https://codefont.dev/pt/fonts/paper-mono</link>
+      <description>Paper Mono — A fonte variável da Paper tem oito pesos (100 a 800) e caracteres para desenhar caixas no terminal. Ative ss01 para ligar os sinais de =&gt;.</description>
+      <guid isPermaLink="true">https://codefont.dev/pt/fonts/paper-mono</guid>
+    </item>
+    <item>
       <title>Pragmata Pro — amostra e download</title>
       <link>https://codefont.dev/pt/fonts/pragmata-pro</link>
       <description>Pragmata Pro — Fonte profissional de programação com ampla cobertura Unicode. Teste a fonte e copie as configurações para o VS Code.</description>
@@ -4054,9 +4090,9 @@
       <guid isPermaLink="true">https://codefont.dev/zh-cn/about</guid>
     </item>
     <item>
-      <title>编程字体推荐 · 98 款免费和付费等宽字体</title>
+      <title>编程字体推荐 · 99 款免费和付费等宽字体</title>
       <link>https://codefont.dev/zh-cn/best-coding-fonts</link>
-      <description>浏览适用于 VS Code 的 98 款编程字体，其中 83 款免费或系统自带，15 款付费，26 款支持连字。可按条件筛选并查看安装指南。</description>
+      <description>浏览适用于 VS Code 的 99 款编程字体，其中 84 款免费或系统自带，15 款付费，27 款支持连字。可按条件筛选并查看安装指南。</description>
       <guid isPermaLink="true">https://codefont.dev/zh-cn/best-coding-fonts</guid>
     </item>
     <item>
@@ -4066,9 +4102,9 @@
       <guid isPermaLink="true">https://codefont.dev/zh-cn/contact</guid>
     </item>
     <item>
-      <title>编程字体预览 · 查看 98 款等宽字体的真实字形</title>
+      <title>编程字体预览 · 查看 99 款等宽字体的真实字形</title>
       <link>https://codefont.dev/zh-cn/fonts</link>
-      <description>浏览 98 款等宽编程字体。每款字体都有独立的样张，可输入自己的文字、查看连字支持情况，并复制 VS Code 设置。</description>
+      <description>浏览 99 款等宽编程字体。每款字体都有独立的样张，可输入自己的文字、查看连字支持情况，并复制 VS Code 设置。</description>
       <guid isPermaLink="true">https://codefont.dev/zh-cn/fonts</guid>
     </item>
     <item>
@@ -4528,6 +4564,12 @@
       <guid isPermaLink="true">https://codefont.dev/zh-cn/fonts/oxygen-mono</guid>
     </item>
     <item>
+      <title>Paper Mono 编程字体预览与下载</title>
+      <link>https://codefont.dev/zh-cn/fonts/paper-mono</link>
+      <description>Paper Mono — Paper 设计的等宽字体，提供 8 种固定字重，可变版本可在 100 到 800 之间微调粗细。用线框字符可以绘制终端表格。开启 ss01 后，=&gt; 等运算符会显示为连字。 在线预览字形并复制 VS Code 字体设置。</description>
+      <guid isPermaLink="true">https://codefont.dev/zh-cn/fonts/paper-mono</guid>
+    </item>
+    <item>
       <title>Pragmata Pro 编程字体预览与下载</title>
       <link>https://codefont.dev/zh-cn/fonts/pragmata-pro</link>
       <description>Pragmata Pro — 专业级编程字体，支持大量 Unicode 在线预览字形并复制 VS Code 字体设置。</description>
@@ -4726,9 +4768,9 @@
       <guid isPermaLink="true">https://codefont.dev/zh-tw/about</guid>
     </item>
     <item>
-      <title>程式碼字型推薦 · 98 款免費和付費等寬字型</title>
+      <title>程式碼字型推薦 · 99 款免費和付費等寬字型</title>
       <link>https://codefont.dev/zh-tw/best-coding-fonts</link>
-      <description>瀏覽適用於 VS Code 的 98 款程式碼字型，其中 83 款免費或系統內建，15 款付費，26 款支援連字。可按條件篩選並查看安裝指南。</description>
+      <description>瀏覽適用於 VS Code 的 99 款程式碼字型，其中 84 款免費或系統內建，15 款付費，27 款支援連字。可按條件篩選並查看安裝指南。</description>
       <guid isPermaLink="true">https://codefont.dev/zh-tw/best-coding-fonts</guid>
     </item>
     <item>
@@ -4738,9 +4780,9 @@
       <guid isPermaLink="true">https://codefont.dev/zh-tw/contact</guid>
     </item>
     <item>
-      <title>程式碼字型預覽 · 查看 98 款等寬字型的真實字形</title>
+      <title>程式碼字型預覽 · 查看 99 款等寬字型的真實字形</title>
       <link>https://codefont.dev/zh-tw/fonts</link>
-      <description>瀏覽 98 款等寬程式碼字型。每款字型都有獨立的樣張，可輸入自己的文字、查看連字支援情況，並複製 VS Code 設定。</description>
+      <description>瀏覽 99 款等寬程式碼字型。每款字型都有獨立的樣張，可輸入自己的文字、查看連字支援情況，並複製 VS Code 設定。</description>
       <guid isPermaLink="true">https://codefont.dev/zh-tw/fonts</guid>
     </item>
     <item>
@@ -5198,6 +5240,12 @@
       <link>https://codefont.dev/zh-tw/fonts/oxygen-mono</link>
       <description>Oxygen Mono — KDE 專案的等寬字型 線上預覽字形並複製 VS Code 字型設定。</description>
       <guid isPermaLink="true">https://codefont.dev/zh-tw/fonts/oxygen-mono</guid>
+    </item>
+    <item>
+      <title>Paper Mono 程式碼字型預覽與下載</title>
+      <link>https://codefont.dev/zh-tw/fonts/paper-mono</link>
+      <description>Paper Mono — Paper 設計的等寬字型，提供 8 種固定字重，可變版本可在 100 到 800 之間微調粗細。用框線字元可以繪製終端機表格。開啟 ss01 後，=&gt; 等運算子會顯示為連字。 線上預覽字形並複製 VS Code 字型設定。</description>
+      <guid isPermaLink="true">https://codefont.dev/zh-tw/fonts/paper-mono</guid>
     </item>
     <item>
       <title>Pragmata Pro 程式碼字型預覽與下載</title>
